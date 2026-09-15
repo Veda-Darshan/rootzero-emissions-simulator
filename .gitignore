@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.pyc
+rootzero-ui/node_modules/
+rootzero-ui/dist/
+.DS_Store

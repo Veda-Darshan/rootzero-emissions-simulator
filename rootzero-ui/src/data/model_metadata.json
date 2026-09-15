@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "target": "co2",
+  "features": [
+    "year",
+    "gdp",
+    "population",
+    "primary_energy_consumption",
+    "coal_co2",
+    "oil_co2",
+    "gas_co2",
+    "flaring_co2",
+    "cement_co2"
+  ],
+  "models": {
+    "xgboost": {
+      "name": "XGBoost / Gradient Boost Regressor",
+      "metrics": {
+        "r2": 0.999,
+        "rmse": 20.851,
+        "mae": 4.967
+      },
+      "feature_importance": {
+        "year": 0.0014,
+        "gdp": 0.0047,
+        "population": 0.0246,
+        "primary_energy_consumption": 0.894,
+        "coal_co2": 0.0375,
+        "oil_co2": 0.012,
+        "gas_co2": 0.0018,
+        "flaring_co2": 0.0005,
+        "cement_co2": 0.0235
+      },
+      "marginal_elasticity": {
+        "coal": 0.992,
+        "oil": 0.965,
+        "gas": 0.978,
+        "efficiency_gain": 0.0024
+      }
+    },
+    "random_forest": {
+      "name": "Random Forest Regressor (100 Trees)",
+      "metrics": {
+        "r2": 0.9986,
+        "rmse": 24.702,
+        "mae": 4.676
+      },
+      "feature_importance": {
+        "year": 0.0005,
+        "gdp": 0.0018,
+        "population": 0.0293,
+        "primary_energy_consumption": 0.9117,
+        "coal_co2": 0.0234,
+        "oil_co2": 0.0123,
+        "gas_co2": 0.0027,
+        "flaring_co2": 0.0034,
+        "cement_co2": 0.0149
+      },
+      "marginal_elasticity": {
+        "coal": 0.941,
+        "oil": 0.912,
+        "gas": 0.935,
+        "efficiency_gain": 0.002
+      }
+    }
+  },
+  "capex_benchmarks": {
+    "solar_wind_capex_per_ton": 72.0,
+    "thermal_replacement_capex_per_ton": 88.0,
+    "efficiency_capex_per_ton": 45.0,
+    "realistic_amortization_years": 15
+  }
+}

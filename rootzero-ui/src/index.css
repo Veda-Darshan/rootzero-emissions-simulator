@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #0c1017;
+    --bg-card: #141a24;
+    --border-card: #1e2638;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #0c1017;
+    color: #cbd5e1;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+/* Tabular numbers for financial and climate data alignment */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0c1017;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2638;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2d374d;
+}
+
+/* Institutional Flat Panel Styling */
+.institutional-panel {
+  background-color: #141a24;
+  border: 1px solid #1e2638;
+}
+
+.institutional-panel-hover:hover {
+  border-color: #2d374d;
+}
+
+/* Minimalist Range Input Styling */
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+input[type=range]:focus {
+  outline: none;
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 6px;
+  cursor: pointer;
+  background: #1e2638;
+  border-radius: 3px;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: #10b981;
+  cursor: pointer;
+  -webkit-appearance: none;
+  margin-top: -5px;
+  border: 2px solid #0c1017;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: #34d399;
+}
+
+input[type=range].slider-amber::-webkit-slider-thumb {
+  background: #f59e0b;
+}
+
+input[type=range].slider-cyan::-webkit-slider-thumb {
+  background: #0284c7;
+}
